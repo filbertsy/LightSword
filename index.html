@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10152b">
+<meta name="description" content="WebBreak — an iOS jailbreak-inspired interface playground. Simulation only.">
+<title>WebBreak</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1021;--panel:#151d38;--panel2:#1b2546;--line:#ffffff16;--muted:#9ba9cb;--text:#f5f7ff;--blue:#6488ff;--cyan:#63d9ed;--green:#71e0b0}
+*{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;min-height:100vh;color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% -15%,#344a91 0,transparent 48%),linear-gradient(160deg,#111a36,#090e1d 72%);overflow-x:hidden}
+button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px 0 44px}.top{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:650;letter-spacing:.2px}.brand-mark{width:34px;height:34px;filter:drop-shadow(0 0 12px #6b91ff66)}.version{border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:#b7c5ed;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.hero{text-align:center;padding:56px 12px 30px}.wing{width:clamp(115px,27vw,168px);height:auto;margin:0 auto 16px;display:block;filter:drop-shadow(0 8px 26px #5b83ff55);animation:float 5s ease-in-out infinite}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#91a8f5}.hero h1{font-size:clamp(36px,8vw,55px);line-height:1.05;letter-spacing:-2px;margin:10px 0 10px;font-weight:650}.hero p{max-width:390px;margin:0 auto;color:var(--muted);font-size:14px}.card{background:linear-gradient(145deg,#1a2547eF,#111a33f2);border:1px solid #ffffff17;border-radius:22px;box-shadow:0 24px 70px #0005;overflow:hidden}.device{padding:20px 21px}.section-label{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#8fa2d5;margin-bottom:14px}.rows{display:grid;grid-template-columns:1fr 1fr;gap:12px}.info{background:#ffffff08;border:1px solid #ffffff0d;border-radius:13px;padding:11px 13px}.info small{display:block;color:#8f9dbd;font-size:11px;margin-bottom:3px}.info strong{font-size:13px;font-weight:550}.status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:6px;box-shadow:0 0 9px #71e0b0}.action{padding:20px;border-top:1px solid var(--line);text-align:center}.primary{width:100%;border:0;border-radius:14px;padding:15px 18px;color:white;font-weight:650;letter-spacing:.2px;background:linear-gradient(105deg,#536fe1,#667fff 55%,#4d9ee9);box-shadow:0 8px 25px #4d73e955;cursor:pointer;transition:transform .18s,filter .18s}.primary:active{transform:scale(.985);filter:brightness(1.12)}.primary:disabled{opacity:.6;cursor:default}.fine{color:#8290b1;font-size:11px;margin:12px 0 0}.progress-wrap{display:none;text-align:left;margin-top:18px}.progress-top{display:flex;justify-content:space-between;color:#b9c7ea;font-size:12px;margin-bottom:9px}.track{height:6px;background:#ffffff14;border-radius:99px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#6281ff,#65d8e7);border-radius:99px;transition:width .35s}.log{font:11px/1.8 ui-monospace,SFMono-Regular,monospace;color:#a8b7dc;background:#090f20;border:1px solid #ffffff0c;border-radius:12px;padding:12px;margin-top:13px;min-height:83px}.log div:before{content:"› ";color:#6e91ff}.bottom{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;color:#7786a9;font-size:11px;margin-top:22px}.bottom span{display:flex;align-items:center;gap:6px}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#202c4c;border:1px solid #ffffff20;border-radius:12px;padding:10px 15px;color:#eaf0ff;font-size:12px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(1deg)}}@media(max-width:430px){.shell{width:min(100% - 24px,760px);padding-top:17px}.hero{padding-top:43px}.rows{gap:8px}.info{padding:10px}.device{padding:17px}.action{padding:17px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="top">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M17 79C28 63 40 42 77 15c-5 18-14 33-27 45 12-5 23-13 34-25-5 23-24 42-52 49 10-9 18-18 24-28C43 66 31 75 17 79Z" fill="#8aa8ff"/><path d="M18 80c20-7 37-22 57-54M28 78c13-12 25-25 37-41M40 73c9-10 17-20 25-31" fill="none" stroke="#d8e5ff" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span>WebBreak</span>
+  </div>
+  <span class="version">Playground · 1.0</span>
+</header>
+<section class="hero">
+  <svg class="wing" viewBox="0 0 220 190" role="img" aria-label="Single stylized wing emblem">
+    <defs><linearGradient id="feather" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5274e8"/><stop offset=".55" stop-color="#8eb6ff"/><stop offset="1" stop-color="#77e0ec"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1efff"/><stop offset="1" stop-color="#7294ff"/></linearGradient></defs>
+    <path d="M24 159C46 118 72 64 176 18c-9 30-25 55-48 74 20-8 39-22 58-43-9 42-42 77-91 94 18-17 33-34 44-52-30 32-67 55-115 68Z" fill="url(#feather)" opacity=".96"/>
+    <path d="M25 159C78 139 121 91 176 18M47 147c32-31 62-62 91-94M72 133c24-25 46-49 68-72M99 117c17-19 33-37 49-55" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    <path d="M24 159c11-21 22-42 36-62 10 19 25 35 45 46-26 9-53 15-81 16Z" fill="#4566d1" opacity=".55"/>
+  </svg>
+  <div class="eyebrow">A different kind of freedom</div>
+  <h1>WebBreak</h1>
+  <p>A jailbreak-inspired interface playground. Explore the experience, without changing your device.</p>
+</section>
+<section class="card" aria-label="Device and simulation panel">
+  <div class="device">
+    <div class="section-label">Environment overview</div>
+    <div class="rows">
+      <div class="info"><small>Browser</small><strong id="browser">Detecting…</strong></div>
+      <div class="info"><small>Platform</small><strong id="platform">Detecting…</strong></div>
+      <div class="info"><small>Display</small><strong id="display">—</strong></div>
+      <div class="info"><small>Playground</small><strong><i class="status-dot"></i>Ready</strong></div>
+    </div>
+  </div>
+  <div class="action">
+    <button class="primary" id="start">Begin experience <span aria-hidden="true">↗</span></button>
+    <p class="fine">UI simulation only · No exploit, installation or device modification</p>
+    <div class="progress-wrap" id="progress" aria-live="polite">
+      <div class="progress-top"><span id="stage">Preparing simulation…</span><strong id="percent">0%</strong></div>
+      <div class="track"><div class="bar" id="bar"></div></div>
+      <div class="log" id="log"><div>WebBreak playground initialized.</div></div>
+    </div>
+  </div>
+</section>
+<footer class="bottom"><span>✦ Browser-based</span><span>◇ No installation</span><span>◎ Simulation mode</span></footer>
+</main>
+<div class="toast" id="toast" role="status">Simulation complete. Your device was not modified.</div>
+<script>
+const ua=navigator.userAgent;
+const isIOS=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const browser=/CriOS/.test(ua)?"Chrome on iOS":/FxiOS/.test(ua)?"Firefox on iOS":/EdgiOS/.test(ua)?"Edge on iOS":/Safari/.test(ua)&&!/Chrome|Chromium/.test(ua)?"Safari":/Chrome|Chromium/.test(ua)?"Chromium-based browser":"Unknown browser";
+document.querySelector("#browser").textContent=browser;
+document.querySelector("#platform").textContent=isIOS?"iOS / iPadOS":navigator.userAgentData?.platform||navigator.platform||"Unknown";
+document.querySelector("#display").textContent=window.innerWidth+" × "+window.innerHeight;
+const start=document.querySelector("#start"),wrap=document.querySelector("#progress"),bar=document.querySelector("#bar"),percent=document.querySelector("#percent"),stage=document.querySelector("#stage"),log=document.querySelector("#log"),toast=document.querySelector("#toast");
+const steps=[["Initializing visual environment",18],["Checking browser capabilities",39],["Loading interface components",63],["Preparing simulated package manager",84],["Finishing playground sequence",100]];
+let running=false;
+start.addEventListener("click",async()=>{if(running)return;running=true;start.disabled=true;start.textContent="Experience running…";wrap.style.display="block";log.innerHTML="";for(const [label,value] of steps){stage.textContent=label+"…";await new Promise(r=>setTimeout(r,720));bar.style.width=value+"%";percent.textContent=value+"%";const line=document.createElement("div");line.textContent=label+" — complete";log.append(line)}stage.textContent="Simulation complete";start.disabled=false;start.textContent="Run again ↻";running=false;toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),3800)});
+</script>
+</body>
+</html>
