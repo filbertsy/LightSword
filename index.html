@@ -19,7 +19,8 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
 
 .module-section{margin-top:17px;padding:19px 20px 17px;border:1px solid #91aaff2b;border-radius:13px;background:linear-gradient(145deg,#172342f2,#0d162bf2);box-shadow:0 18px 50px #0003}.module-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.module-heading .section-label{margin:0 0 3px}.module-heading h2{font-size:18px;margin:0;letter-spacing:-.4px}.module-count{font:9px ui-monospace,monospace;letter-spacing:1px;color:#a9b9e8;border:1px solid #819cff30;padding:6px 8px;border-radius:4px}.module-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.module-card{min-width:0;padding:13px;border:1px solid #8daaff24;border-radius:9px;background:linear-gradient(145deg,#0e1931,#0a1225);position:relative;overflow:hidden}.module-card:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:var(--module-color,#6e91ff);opacity:.9}.module-rce{--module-color:#65c5ed}.module-pac{--module-color:#b69aff}.module-sbx{--module-color:#e3bd78}.module-kern{--module-color:#70dcb7}.module-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.module-icon{width:26px;height:26px;display:grid;place-items:center;border-radius:6px;background:#668cff18;color:var(--module-color);font-size:16px}.module-code{font:9px ui-monospace,monospace;letter-spacing:.7px;color:#93a6d1}.module-state{margin-left:auto;font:8px ui-monospace,monospace;letter-spacing:.5px;color:#71dfb3}.module-card h3{font-size:13px;margin:11px 0 5px;letter-spacing:-.1px}.module-card p{min-height:36px;font-size:10px;line-height:1.55;color:#8d9cbd;margin:0}.module-foot{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding-top:9px;border-top:1px solid #ffffff0c;font:8px ui-monospace,monospace;letter-spacing:.6px;color:#7184ae}.module-foot span:last-child{color:#76dcb4}.module-foot i,.module-console-head i{display:inline-block;width:5px;height:5px;border-radius:50%;background:#71e0b0;box-shadow:0 0 7px #71e0b0;margin-left:3px}.module-console{margin-top:12px;padding:11px 12px;border:1px solid #82a4ff20;border-radius:7px;background:#070d1b;font:9px/1.6 ui-monospace,SFMono-Regular,monospace}.module-console-head{display:flex;justify-content:space-between;gap:8px;padding-bottom:8px;margin-bottom:5px;border-bottom:1px solid #ffffff12;color:#9eb5e8;letter-spacing:.8px;font-size:8px}.module-console-head span:last-child{color:#687da8}.module-console-line{display:grid;grid-template-columns:62px 1fr 42px;gap:8px;padding:3px 0;color:#899abd}.module-console-line b{color:#7da3ff;font-weight:500}.module-console-line em{font-style:normal;text-align:right;color:#72ddb3;font-size:8px}.module-console-line span{overflow-wrap:anywhere}
 @media(max-width:520px){.module-section{padding:16px 13px}.module-grid{grid-template-columns:1fr}.module-card p{min-height:0}.module-console-line{grid-template-columns:53px 1fr 35px;gap:5px;font-size:8px}.module-console-head{font-size:7px}}
-\n</style>
+
+</style>
 </head>
 <body>
 <main class="shell">
@@ -103,7 +104,8 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
     <div class="module-console-line"><b>WX-KERN</b><span>Kernel diagnostic profile descriptor loaded.</span><em>READY</em></div>
   </div>
 </section>
-\n<section class="extras">
+
+<section class="extras">
   <div class="extras-head"><div><div class="section-label">APT PACKAGE SERVICE</div><h2>Installed &amp; Available</h2></div><span class="repo-count">REPOSITORIES · 03</span></div>
   <div class="package-grid">
     <article class="package"><div class="package-icon cyan">⌘</div><div class="package-info"><strong>PreferenceLoader</strong><small>System · 2.2.6</small></div><span class="package-state">AVAILABLE</span></article>
@@ -421,7 +423,8 @@ const moduleStages = [
  ]}
 ];
 steps.splice(7,0,...moduleStages);
-\nlet running=false;
+
+let running=false;
 let startedAt=0;
 function addLog(level,message){
  const elapsed=((performance.now()-startedAt)/1000).toFixed(3).padStart(6,"0");
