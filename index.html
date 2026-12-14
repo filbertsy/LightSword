@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#10152b">
-<meta name="description" content="WebBreak — iOS system customization utility.">
-<title>WebBreak</title>
+<meta name="description" content="LightSword — iOS system customization utility.">
+<title>LightSword</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1021;--panel:#151d38;--panel2:#1b2546;--line:#ffffff16;--muted:#9ba9cb;--text:#f5f7ff;--blue:#6488ff;--cyan:#63d9ed;--green:#71e0b0}
 *{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;min-height:100vh;color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% -15%,#344a91 0,transparent 48%),linear-gradient(160deg,#111a36,#090e1d 72%);overflow-x:hidden}
@@ -26,9 +26,9 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
 <header class="top">
   <div class="brand">
     <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M17 79C28 63 40 42 77 15c-5 18-14 33-27 45 12-5 23-13 34-25-5 23-24 42-52 49 10-9 18-18 24-28C43 66 31 75 17 79Z" fill="#8aa8ff"/><path d="M18 80c20-7 37-22 57-54M28 78c13-12 25-25 37-41M40 73c9-10 17-20 25-31" fill="none" stroke="#d8e5ff" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>WebBreak</span>
+    <span>LightSword</span>
   </div>
-  <span class="version">ROOTLESS · 1.0.0</span>
+  <span class="version">LIGHTSWORD · 1.0.0</span>
 </header>
 <section class="hero">
   <svg class="wing" viewBox="0 0 220 190" role="img" aria-label="Single stylized wing emblem">
@@ -38,7 +38,7 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
     <path d="M24 159c11-21 22-42 36-62 10 19 25 35 45 46-26 9-53 15-81 16Z" fill="#4566d1" opacity=".55"/>
   </svg>
   <div class="eyebrow">SYSTEM MODIFICATION TOOLKIT</div>
-  <h1>WebBreak</h1>
+  <h1>LightSword</h1>
   <p>Advanced system customization. Package management. Runtime diagnostics.</p>
   <div class="hero-meta"><span><i class="pulse"></i> SESSION READY</span><span>BUILD 1.0.0</span><span>CH3CKMATE ENGINE</span></div>
 </section>
@@ -58,7 +58,7 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
     <div class="progress-wrap" id="progress" aria-live="polite">
       <div class="progress-top"><span id="stage">Preparing simulation…</span><strong id="percent">0%</strong></div>
       <div class="track"><div class="bar" id="bar"></div></div>
-      <div class="log" id="log"><div>WebBreak console initialized.</div></div>
+      <div class="log" id="log"><div>LightSword console initialized.</div></div>
     </div>
   </div>
 </section>
@@ -128,8 +128,8 @@ document.querySelector("#display").textContent=window.innerWidth+" × "+window.i
 const start=document.querySelector("#start"),wrap=document.querySelector("#progress"),bar=document.querySelector("#bar"),percent=document.querySelector("#percent"),stage=document.querySelector("#stage"),log=document.querySelector("#log"),toast=document.querySelector("#toast");
 const steps=[
  {label:"Preflight · session and device profile",value:8,lines:[
-  ["SYSTEM","WEBBREAK // SESSION OPEN"],
-  ["INFO","session.id = WB-"+Math.random().toString(16).slice(2,10).toUpperCase()],
+  ["SYSTEM","LIGHTSWORD // SESSION OPEN"],
+  ["INFO","session.id = LS-"+Math.random().toString(16).slice(2,10).toUpperCase()],
   ["INFO","runtime.target = device-profile"],
   ["INFO","runtime.profile = CH3CKMATE"],
   ["INFO","Checking document lifecycle state…"],
@@ -156,7 +156,7 @@ const steps=[
  ]},
  {label:"Initializing wxploit",value:29,lines:[
   ["SYSTEM","WXploit :: INITIALIZE"],
-  ["INFO","wxploit.version = WEBBREAK-DEMO"],
+  ["INFO","wxploit.version = LIGHTSWORD-DEMO"],
   ["INFO","wxploit.target = current-session"],
   ["INFO","Creating virtual execution context…"],
   ["INFO","Attaching event journal…"],
@@ -246,7 +246,7 @@ const steps=[
   ["OK","Session summary generated."],
   ["SYSTEM","CH3CKMATE.shutdown()"],
   ["SYSTEM","WXploit.shutdown()"],
-  ["SYSTEM","WEBBREAK // SESSION CLOSED"],
+  ["SYSTEM","LIGHTSWORD // SESSION CLOSED"],
   ["OK","Session closed."]
  ]}
 ];
@@ -436,7 +436,7 @@ start.addEventListener("click",async()=>{
  if(running)return;
  running=true;startedAt=performance.now();start.disabled=true;start.textContent="Processing…";
  wrap.style.display="block";log.innerHTML="";bar.style.width="0%";percent.textContent="0%";
- addLog("SYSTEM","WEBBREAK_SESSION_START");
+ addLog("SYSTEM","LIGHTSWORD_SESSION_START");
  addLog("INFO","Console verbosity: TRACE.");
  for(const step of steps){
   stage.textContent=step.label+"…";
