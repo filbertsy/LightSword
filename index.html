@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#10152b">
-<meta name="description" content="WebBreak — an iOS jailbreak-inspired interface playground. Simulation only.">
+<meta name="description" content="WebBreak — iOS system customization utility.">
 <title>WebBreak</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1021;--panel:#151d38;--panel2:#1b2546;--line:#ffffff16;--muted:#9ba9cb;--text:#f5f7ff;--blue:#6488ff;--cyan:#63d9ed;--green:#71e0b0}
@@ -25,7 +25,7 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
     <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M17 79C28 63 40 42 77 15c-5 18-14 33-27 45 12-5 23-13 34-25-5 23-24 42-52 49 10-9 18-18 24-28C43 66 31 75 17 79Z" fill="#8aa8ff"/><path d="M18 80c20-7 37-22 57-54M28 78c13-12 25-25 37-41M40 73c9-10 17-20 25-31" fill="none" stroke="#d8e5ff" stroke-width="2.5" stroke-linecap="round"/></svg>
     <span>WebBreak</span>
   </div>
-  <span class="version">CH3CKMATE · 1.0.0</span>
+  <span class="version">ROOTLESS · 1.0.0</span>
 </header>
 <section class="hero">
   <svg class="wing" viewBox="0 0 220 190" role="img" aria-label="Single stylized wing emblem">
@@ -34,33 +34,33 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
     <path d="M25 159C78 139 121 91 176 18M47 147c32-31 62-62 91-94M72 133c24-25 46-49 68-72M99 117c17-19 33-37 49-55" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linecap="round" opacity=".9"/>
     <path d="M24 159c11-21 22-42 36-62 10 19 25 35 45 46-26 9-53 15-81 16Z" fill="#4566d1" opacity=".55"/>
   </svg>
-  <div class="eyebrow">iOS customization environment</div>
+  <div class="eyebrow">SYSTEM MODIFICATION TOOLKIT</div>
   <h1>WebBreak</h1>
-  <p>Break the ordinary. Explore a classic jailbreak-style control panel and package environment.</p>
+  <p>Advanced system customization. Package management. Runtime diagnostics.</p>
   <div class="hero-meta"><span><i class="pulse"></i> SESSION READY</span><span>BUILD 1.0.0</span><span>CH3CKMATE ENGINE</span></div>
 </section>
 <section class="card" aria-label="Device and simulation panel">
   <div class="device">
-    <div class="panel-heading"><div><div class="section-label">Connected device</div><strong class="panel-title">Device overview</strong></div><span class="live-chip"><i></i> DETECTED</span></div>
+    <div class="panel-heading"><div><div class="section-label">TARGET DEVICE</div><strong class="panel-title">System information</strong></div><span class="live-chip"><i></i> DETECTED</span></div>
     <div class="rows">
       <div class="info"><small>Browser</small><strong id="browser">Detecting…</strong></div>
       <div class="info"><small>Platform</small><strong id="platform">Detecting…</strong></div>
       <div class="info"><small>Display</small><strong id="display">—</strong></div>
-      <div class="info"><small>Playground</small><strong><i class="status-dot"></i>Ready</strong></div>
+      <div class="info"><small>Runtime</small><strong><i class="status-dot"></i>Standby</strong></div>
     </div>
   </div>
   <div class="action">
-    <button class="primary" id="start"><span class="button-icon">✦</span> Jailbreak <span aria-hidden="true">↗</span></button>
+    <button class="primary" id="start"><span class="button-icon">✦</span> Start Jailbreak <span aria-hidden="true">↗</span></button>
     <p class="fine">UI simulation only · No exploit, installation or device modification</p>
     <div class="progress-wrap" id="progress" aria-live="polite">
       <div class="progress-top"><span id="stage">Preparing simulation…</span><strong id="percent">0%</strong></div>
       <div class="track"><div class="bar" id="bar"></div></div>
-      <div class="log" id="log"><div>WebBreak playground initialized.</div></div>
+      <div class="log" id="log"><div>WebBreak console initialized.</div></div>
     </div>
   </div>
 </section>
 <section class="extras">
-  <div class="extras-head"><div><div class="section-label">WebBreak utilities</div><h2>Package Manager</h2></div><span class="repo-count">3 SOURCES</span></div>
+  <div class="extras-head"><div><div class="section-label">APT PACKAGE SERVICE</div><h2>Installed &amp; Available</h2></div><span class="repo-count">REPOSITORIES · 03</span></div>
   <div class="package-grid">
     <article class="package"><div class="package-icon cyan">⌘</div><div class="package-info"><strong>PreferenceLoader</strong><small>System · 2.2.6</small></div><span class="package-state">AVAILABLE</span></article>
     <article class="package"><div class="package-icon violet">◈</div><div class="package-info"><strong>SnowBoard</strong><small>Themes · 1.5.30</small></div><span class="package-state">AVAILABLE</span></article>
@@ -69,9 +69,9 @@ button{font:inherit}.shell{width:min(100% - 32px,760px);margin:auto;padding:25px
   <div class="source-row"><span><i class="source-dot"></i> Havoc Repository</span><span>packages.havoc.app</span><b>ACTIVE</b></div>
   <div class="source-row"><span><i class="source-dot"></i> Chariz Repository</span><span>repo.chariz.com</span><b>ACTIVE</b></div>
   <div class="source-row"><span><i class="source-dot"></i> Bingner Repository</span><span>apt.bingner.com</span><b>ACTIVE</b></div>
-  <p class="catalog-note">Catalog entries are visual examples. Package actions are not enabled.</p>
+  <p class="catalog-note">Repository metadata loaded. Package actions unavailable.</p>
 </section>
-<footer class="bottom"><span>✦ Browser-based</span><span>◇ No installation</span><span>◎ Simulation mode</span></footer>
+<footer class="bottom"><span>✦ CH3CKMATE CORE</span><span>◇ WXploit ENGINE</span><span>◎ APT INTERFACE</span></footer>
 </main>
 <div class="toast" id="toast" role="status">Simulation complete. Your device was not modified.</div>
 <script>
@@ -86,7 +86,7 @@ const steps=[
  {label:"Preflight · session and device profile",value:8,lines:[
   ["SYSTEM","WEBBREAK // SESSION OPEN"],
   ["INFO","session.id = WB-"+Math.random().toString(16).slice(2,10).toUpperCase()],
-  ["INFO","runtime.target = browser-sandbox"],
+  ["INFO","runtime.target = device-profile"],
   ["INFO","runtime.profile = CH3CKMATE"],
   ["INFO","Checking document lifecycle state…"],
   ["INFO","Reading user-agent profile…"],
@@ -180,7 +180,7 @@ const steps=[
   ["INFO","Building local catalog preview…"],
   ["INFO","Checking install-action guard…"],
   ["OK","Catalog preview generated."],
-  ["WARN","Install actions are disabled in this playground."]
+  ["WARN","Package installation service is unavailable."]
  ]},
  {label:"Verifying operation result",value:91,lines:[
   ["SYSTEM","WXploit :: RESULT VALIDATION"],
@@ -354,9 +354,9 @@ function addLog(level,message){
 }
 start.addEventListener("click",async()=>{
  if(running)return;
- running=true;startedAt=performance.now();start.disabled=true;start.textContent="Experience running…";
+ running=true;startedAt=performance.now();start.disabled=true;start.textContent="Processing…";
  wrap.style.display="block";log.innerHTML="";bar.style.width="0%";percent.textContent="0%";
- addLog("SYSTEM","WEBBREAK_PLAYGROUND_SESSION_START");
+ addLog("SYSTEM","WEBBREAK_SESSION_START");
  addLog("INFO","Console verbosity: TRACE.");
  for(const step of steps){
   stage.textContent=step.label+"…";
@@ -368,7 +368,7 @@ start.addEventListener("click",async()=>{
  stage.textContent="Simulation complete";
  addLog("SYSTEM","Session closed normally.");
  addLog("INFO","Elapsed session time: "+((performance.now()-startedAt)/1000).toFixed(2)+" seconds.");
- start.disabled=false;start.textContent="Run again ↻";running=false;
+ start.disabled=false;start.textContent="Run Again ↻";running=false;
  toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),3800);
 });
 </script>
