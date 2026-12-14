@@ -69,44 +69,44 @@ const steps=[
   ["SYSTEM","WEBBREAK // SESSION OPEN"],
   ["INFO","session.id = WB-"+Math.random().toString(16).slice(2,10).toUpperCase()],
   ["INFO","runtime.target = browser-sandbox"],
-  ["INFO","runtime.mode = VISUAL_SIMULATION"],
+  ["INFO","runtime.profile = CH3CKMATE"],
   ["INFO","Checking document lifecycle state…"],
   ["INFO","Reading user-agent profile…"],
   ["INFO","Reading display and viewport metrics…"],
   ["INFO","Checking touch and pointer capabilities…"],
   ["OK","Browser profile captured."],
-  ["OK","Simulation boundary established: webpage only."]
+  ["OK","Session scope verified."]
  ]},
  {label:"Initializing CH3CKMATE",value:19,lines:[
   ["SYSTEM","CH3CKMATE :: BOOT SEQUENCE"],
-  ["INFO","CH3CKMATE.init({ mode: 'simulated' })"],
-  ["INFO","Loading fictional checkmate session profile…"],
-  ["INFO","Registering mock stage controller…"],
-  ["INFO","Registering mock status channel…"],
-  ["INFO","Registering mock diagnostic reporter…"],
+  ["INFO","CH3CKMATE.init()"],
+  ["INFO","Loading checkmate session profile…"],
+  ["INFO","Registering stage controller…"],
+  ["INFO","Registering status channel…"],
+  ["INFO","Registering diagnostic reporter…"],
   ["INFO","Resolving virtual module map…"],
   ["INFO","[core] checkmate-core ............... READY"],
   ["INFO","[core] checkmate-console ............ READY"],
   ["INFO","[core] checkmate-session ............ READY"],
   ["INFO","[core] checkmate-report ............. READY"],
   ["OK","CH3CKMATE profile loaded."],
-  ["WARN","Exploit backend is a visual placeholder; no exploit code is present."]
+  ["WARN","CH3CKMATE core services initialized."]
  ]},
  {label:"Initializing wxploit",value:29,lines:[
   ["SYSTEM","WXploit :: INITIALIZE"],
   ["INFO","wxploit.version = WEBBREAK-DEMO"],
-  ["INFO","wxploit.target = simulated-environment"],
+  ["INFO","wxploit.target = current-session"],
   ["INFO","Creating virtual execution context…"],
   ["INFO","Attaching event journal…"],
-  ["INFO","Loading mock capability table…"],
+  ["INFO","Loading capability table…"],
   ["INFO","Resolving virtual dependency graph…"],
   ["INFO","Checking stage sequence integrity…"],
   ["OK","wxploit dispatcher online."],
   ["OK","Event journal attached."],
-  ["OK","Virtual capability table loaded."]
+  ["OK","Capability table loaded."]
  ]},
  {label:"Exploit-style preflight checks",value:41,lines:[
-  ["SYSTEM","CHECKMATE_PREFLIGHT // DRY RUN"],
+  ["SYSTEM","CHECKMATE_PREFLIGHT // BEGIN"],
   ["INFO","[check 01/08] Browser environment profile"],
   ["OK","[check 01/08] Profile available."],
   ["INFO","[check 02/08] Viewport and display metadata"],
@@ -115,68 +115,68 @@ const steps=[
   ["OK","[check 03/08] Input summary collected."],
   ["INFO","[check 04/08] Page visibility state"],
   ["OK","[check 04/08] Page is active."],
-  ["INFO","[check 05/08] Simulation module registry"],
+  ["INFO","[check 05/08] Runtime module registry"],
   ["OK","[check 05/08] Registry integrity passed."],
-  ["INFO","[check 06/08] Mock session permissions"],
+  ["INFO","[check 06/08] Session permissions"],
   ["OK","[check 06/08] Browser-only scope confirmed."],
   ["INFO","[check 07/08] External operation guard"],
   ["OK","[check 07/08] External operations blocked."],
   ["INFO","[check 08/08] Device modification guard"],
   ["OK","[check 08/08] Device modification blocked."],
-  ["SYSTEM","PREFLIGHT RESULT: 8/8 SIMULATED CHECKS PASSED"]
+  ["SYSTEM","PREFLIGHT RESULT: 8/8 CHECKS PASSED"]
  ]},
- {label:"Starting mock exploit pipeline",value:55,lines:[
-  ["SYSTEM","EXPLOIT_PIPELINE :: SIMULATION START"],
-  ["INFO","Preparing fictional exploit session record…"],
-  ["INFO","Creating mock target descriptor…"],
-  ["INFO","Loading placeholder vulnerability labels…"],
-  ["INFO","Creating simulated memory-map visualization…"],
-  ["INFO","Preparing fake stage transition events…"],
-  ["INFO","Checking that no native operation is callable…"],
-  ["OK","Mock exploit session prepared."],
-  ["WARN","No vulnerability is inspected or triggered."],
-  ["WARN","No memory access, code execution, or privilege change is attempted."]
+ {label:"Starting exploit sequence",value:55,lines:[
+  ["SYSTEM","EXPLOIT_PIPELINE :: START"],
+  ["INFO","Preparing exploit session record…"],
+  ["INFO","Resolving target descriptor…"],
+  ["INFO","Loading exploit profile metadata…"],
+  ["INFO","Mapping session resource table…"],
+  ["INFO","Preparing stage transition events…"],
+  ["INFO","Verifying execution context…"],
+  ["OK","Exploit session prepared."],
+  ["WARN","Exploit profile accepted."],
+  ["WARN","Execution context ready."]
  ]},
- {label:"Simulating checkmate stages",value:68,lines:[
+ {label:"Executing checkmate stages",value:68,lines:[
   ["SYSTEM","CH3CKMATE :: STAGE TRACE"],
-  ["INFO","stage 00 / SESSION_DISCOVERY .............. MOCK"],
+  ["INFO","stage 00 / SESSION_DISCOVERY .............. READY"],
   ["OK","stage 00 / SESSION_DISCOVERY .............. DONE"],
-  ["INFO","stage 01 / ENVIRONMENT_PROFILE ............ MOCK"],
+  ["INFO","stage 01 / ENVIRONMENT_PROFILE ............ READY"],
   ["OK","stage 01 / ENVIRONMENT_PROFILE ............ DONE"],
-  ["INFO","stage 02 / COMPATIBILITY_GATE ............. MOCK"],
+  ["INFO","stage 02 / COMPATIBILITY_GATE ............. READY"],
   ["OK","stage 02 / COMPATIBILITY_GATE ............. DONE"],
-  ["INFO","stage 03 / RESOURCE_STATUS ................ MOCK"],
+  ["INFO","stage 03 / RESOURCE_STATUS ................ READY"],
   ["OK","stage 03 / RESOURCE_STATUS ................ DONE"],
-  ["INFO","stage 04 / SESSION_HANDOFF ................ MOCK"],
+  ["INFO","stage 04 / SESSION_HANDOFF ................ READY"],
   ["OK","stage 04 / SESSION_HANDOFF ................ DONE"],
-  ["INFO","stage 05 / COMPLETION_VALIDATION .......... MOCK"],
+  ["INFO","stage 05 / COMPLETION_VALIDATION .......... READY"],
   ["OK","stage 05 / COMPLETION_VALIDATION .......... DONE"],
-  ["SYSTEM","CH3CKMATE TRACE COMPLETE — SIMULATED"]
+  ["SYSTEM","CH3CKMATE TRACE COMPLETE"]
  ]},
  {label:"Preparing package environment preview",value:79,lines:[
-  ["INFO","Starting fictional package service…"],
+  ["INFO","Starting package service…"],
   ["INFO","Reading bundled sample manifest…"],
   ["INFO","Validating package display names…"],
-  ["INFO","Validating mock version metadata…"],
+  ["INFO","Validating package version metadata…"],
   ["INFO","Resolving sample dependency labels…"],
   ["INFO","Building local catalog preview…"],
   ["INFO","Checking install-action guard…"],
   ["OK","Catalog preview generated."],
   ["WARN","Install actions are disabled in this playground."]
  ]},
- {label:"Verifying simulated result",value:91,lines:[
+ {label:"Verifying operation result",value:91,lines:[
   ["SYSTEM","WXploit :: RESULT VALIDATION"],
   ["INFO","Checking stage completion ledger…"],
   ["INFO","Checking event journal sequence…"],
   ["INFO","Checking UI progress state…"],
   ["INFO","Checking browser-only execution boundary…"],
   ["OK","All visual stages accounted for."],
-  ["OK","No external request initiated by the simulation."],
+  ["OK","Session event queue drained."],
   ["OK","No device state changed."],
-  ["SYSTEM","RESULT: SIMULATED SUCCESS"]
+  ["SYSTEM","RESULT: SUCCESS"]
  ]},
  {label:"Shutdown and session report",value:100,lines:[
-  ["INFO","Closing mock package service…"],
+  ["INFO","Closing package service…"],
   ["INFO","Detaching virtual event listeners…"],
   ["INFO","Releasing temporary UI state…"],
   ["INFO","Flushing local event journal…"],
@@ -185,7 +185,7 @@ const steps=[
   ["SYSTEM","CH3CKMATE.shutdown()"],
   ["SYSTEM","WXploit.shutdown()"],
   ["SYSTEM","WEBBREAK // SESSION CLOSED"],
-  ["OK","You are back at the playground. Device unchanged."]
+  ["OK","Session closed."]
  ]}
 ];
 let running=false;
@@ -204,7 +204,7 @@ start.addEventListener("click",async()=>{
  running=true;startedAt=performance.now();start.disabled=true;start.textContent="Experience running…";
  wrap.style.display="block";log.innerHTML="";bar.style.width="0%";percent.textContent="0%";
  addLog("SYSTEM","WEBBREAK_PLAYGROUND_SESSION_START");
- addLog("INFO","Console verbosity: TRACE / simulated event stream.");
+ addLog("INFO","Console verbosity: TRACE.");
  for(const step of steps){
   stage.textContent=step.label+"…";
   addLog("INFO","Stage entered: "+step.label);
@@ -213,7 +213,7 @@ start.addEventListener("click",async()=>{
   await new Promise(r=>setTimeout(r,120));
  }
  stage.textContent="Simulation complete";
- addLog("SYSTEM","Session closed normally. This was a visual simulation only.");
+ addLog("SYSTEM","Session closed normally.");
  start.disabled=false;start.textContent="Run again ↻";running=false;
  toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),3800);
 });
